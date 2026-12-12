@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact • Vignesh Sivaguru</title>
+<meta name="description" content="Contact Vignesh Sivaguru for software and AI engineering opportunities.">
+<style>
+@view-transition{navigation:auto}
+@font-face{font-family:Onest;src:url(../fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--background:#e8e4e0;--panel:#f6f2ee;--text:#201b19;--muted:#594c46;--line:#d6c9c3}
+:root[data-mode="dark"]{--background:#1a1818;--panel:#282322;--text:#f3eae6;--muted:#d2bfba;--line:#574844}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);background:var(--background);font:1rem/1.55 Onest,system-ui,sans-serif}
+main{width:min(calc(100% - 2rem),48rem);margin:0 auto;padding:clamp(2rem,8vw,6rem) 0}
+nav{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1.4rem}
+a{color:inherit;text-underline-offset:.2em}
+.panel{border:1px solid var(--line);border-radius:1.5rem;background:var(--panel);padding:clamp(1.35rem,6vw,3.75rem)}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.06em;line-height:1.03;margin:0 0 .65rem}
+.intro{margin:0;color:var(--muted)}
+dl{display:grid;gap:.55rem;margin:1.6rem 0 1.45rem}
+dl div{border-top:1px solid var(--line);padding-top:.65rem}
+dt{font-weight:680;font-size:.83rem;color:var(--muted)}
+dd{margin:.15rem 0 .35rem;overflow-wrap:anywhere;font-size:1.05rem}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.action{display:inline-flex;align-items:center;min-height:44px;padding:.56rem 1rem;border:1px solid var(--line);border-radius:999px;font:inherit;font-weight:650;color:var(--text);background:transparent;cursor:pointer;text-decoration:none}
+.action.primary{background:var(--text);color:var(--panel);border-color:var(--text)}
+.action[hidden]{display:none}
+.action:hover{text-decoration:underline}
+#copy-status{min-height:1.35em;font-size:.875rem;color:var(--muted);margin-bottom:0}
+</style>
+<script>try{if(localStorage.getItem('vignesh-mode')==='dark')document.documentElement.dataset.mode='dark'}catch{}</script>
+</head>
+<body>
+<main>
+<nav aria-label="Portfolio"><a href="../">Home</a><a href="../work/">Projects and Research</a></nav>
+<section class="panel" aria-labelledby="contact-title">
+<h1 id="contact-title">Contact Vignesh</h1>
+<p class="intro">For software engineering, AI, and research opportunities.</p>
+<dl>
+<div><dt>Email</dt><dd><a id="email" href="mailto:vignesh45101@gmail.com">vignesh45101@gmail.com</a></dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+917904804470">+91 79048 04470</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287">Vignesh Sivaguru</a></dd></div>
+</dl>
+<div class="actions">
+<a class="action primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vignesh45101%40gmail.com">Compose in Gmail</a>
+<button class="action" id="copy-email" type="button" hidden>Copy email</button>
+</div>
+<p id="copy-status" role="status"></p>
+</section>
+</main>
+<script>
+const copy = document.querySelector('#copy-email');
+const email = document.querySelector('#email');
+const status = document.querySelector('#copy-status');
+copy.hidden = false;
+copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(email.textContent);
+    status.textContent = 'Email address copied.';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(email);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent = 'Email selected. Use your browser’s Copy command.';
+  }
+});
+</script>
+</body>
+</html>

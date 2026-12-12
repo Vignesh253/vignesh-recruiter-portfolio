@@ -572,7 +572,7 @@ html[data-mode="dark"] .skel::after{background-image:linear-gradient(100deg,#231
     if (EMBED){ parent.postMessage({ wall: 'go', to }, location.origin === 'null' ? '*' : location.origin); return; }
     if (to === 'home') location.href = HOME;
     else if (to === 'about' || to === 'achievements') location.href = HOME + '#' + to;
-    else if (to === 'contact') location.href = HOME + '#contact';
+    else if (to === 'contact') location.href = new URL('../contact/', location.href);
     else if (to.startsWith('door:')) location.href = HOME + '#' + SLUGS[+to.slice(5)];
   };
   document.addEventListener('click', e => {
