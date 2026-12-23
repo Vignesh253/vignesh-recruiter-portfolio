@@ -1311,7 +1311,7 @@ window.__modest=weak||coarse;window.__slowNet=slow;})();
   <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287" target="_blank" rel="noopener noreferrer">Vignesh Sivaguru</a></dd></div>
 </dl>
     <div class="sf__cols">
-      <div><h3>Work</h3><ul class="work"><li><a href="voice-ai/" data-door="0">Medi-E-learn</a></li><li><a href="language-ai/" data-door="1">LegalGPT</a></li><li><a href="agent-systems/" data-door="2">RegulatorAI</a></li><li><a href="research/" data-door="3">Research</a></li><li><a href="ai-engineering/">More projects</a></li></ul></div>
+      <div><h3>Work</h3><ul class="work"><li><a href="voice-ai/" data-door="0">Medi-E-learn</a></li><li><a href="voice-ai/#diarization">Speaker diarization &amp; ASR</a></li><li><a href="language-ai/" data-door="1">LegalGPT</a></li><li><a href="agent-systems/" data-door="2">RegulatorAI</a></li><li><a href="research/" data-door="3">Research</a></li><li><a href="ai-engineering/">More projects</a></li></ul></div>
       <div><h3>Navigate</h3><ul><li><a href="./" data-go="home">Home</a></li><li><a href="./#about" data-go="about">My story</a></li><li><button data-contact>Contact</button></li><li><button data-go="achievements">Achievements</button></li><li><a href="https://github.com/Vignesh253">GitHub</a></li><li><a href="https://www.linkedin.com/in/vignesh-sivaguru-0a2396287">LinkedIn</a></li></ul></div>
       <div><h3>Status</h3><ul><li class="st">Open to software and AI roles</li><li class="st">Software · AI · NLP · Agents</li><li class="st">Local time <span data-ftime>—</span></li></ul></div>
     </div>
@@ -2284,7 +2284,7 @@ const toggleMode = () => setMode(getMode() === 'dark' ? 'light' : 'dark');
 
   // from the nav or a link: go down to the doors, face the right one, then open it and walk in
   // what each door holds: shown beside the door on hover (desktop), under the swipe hint on phones
-  const INFO = [["Medi-E-learn", "Multilingual clinical training", ["11 Indian languages", "AI patient simulations", "CBME-based feedback"]], ["LegalGPT", "Multilingual document Q&A", ["English, Hindi, and Tamil", "Hybrid retrieval", "Citation verification"]], ["RegulatorAI", "Multi-agent compliance intelligence", ["Six LangGraph agents", "Compliance reports", "Jira and audit trail"]], ["Research", "3 IEEE publications · 2 under review", ["Multimodal NLP", "Speech synthesis", "Computer vision"]]];
+  const INFO = [["Medi-E-learn", "Multilingual voice AI and speech research", ["11 Indian languages", "AI patient simulations", "Speaker diarization and ASR"]], ["LegalGPT", "Multilingual document Q&A", ["English, Hindi, and Tamil", "Hybrid retrieval", "Citation verification"]], ["RegulatorAI", "Multi-agent compliance intelligence", ["Six LangGraph agents", "Compliance reports", "Jira and audit trail"]], ["Research", "3 IEEE publications · 2 under review", ["Multimodal NLP", "Speech synthesis", "Computer vision"]]];
   const dinfo = $('#dinfo'), wallEl = $('.doors__wall', sec), MOB = matchMedia('(max-width: 639.98px)');
   units.forEach((u, i) => $('.doorway', u).setAttribute('aria-description', INFO[i][1] + ': ' + INFO[i][2].join(', ')));
   const setInfo = i => { dinfo.querySelector('.dinfo__h').textContent = INFO[i][0]; dinfo.querySelector('.dinfo__t').textContent = INFO[i][1]; dinfo.querySelector('.dinfo__p').innerHTML = INFO[i][2].map(s => `<li>${s}</li>`).join(''); };
